@@ -10,7 +10,7 @@
     @override
     Widget build(BuildContext context) {
       return MaterialApp(
-        title: 'Fashion Shop',
+        title: 'Teerapat',
         debugShowCheckedModeBanner: false,
         theme: ThemeData(
           colorScheme: ColorScheme.fromSeed(
@@ -131,7 +131,7 @@
             appBar: AppBar(
               backgroundColor: Colors.purple,
               foregroundColor: Colors.white,
-              title: const Text("Fashion Collection"),
+              title: const Text("Teerapat"),
             ),
             body: maxWidth >= 900 && _selectedCourse != null
                 ? _buildWideLayout()
